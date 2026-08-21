@@ -1,0 +1,6 @@
+{
+  "name": "Fitlife Gym Guntur",
+  "description": "Premium, modern fitness gym in Lakshmipuram, Guntur featuring advanced equipment, spacious air-conditioned workout zones, and personal training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
